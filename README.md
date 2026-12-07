@@ -7,15 +7,17 @@
   </p>
 </div>
 
-Desenvolvo software para **saúde pública, educação e empresas**, da interface ao banco de dados. Sou fundador da **Wirgo Tecnologia** e tenho interesse em aplicações orientadas a dados.
+Desenvolvo software para **saúde pública, educação e empresas**, da interface ao banco de dados. Tenho interesse em aplicações orientadas a dados.
 
 ## Projetos
 
 <a href="https://icosaude.com.br"><img src="./assets/icos-saude.svg" width="960" alt="Conheça o ICOS Saúde, plataforma em produção na rede pública municipal de saúde."></a>
 
-- **[Uniclass](https://github.com/ItalocOliveira/Uniclass-v2.0)** — mapa interativo para encontrar salas e outros espaços no campus.
-- **[Ouvidoria Unifacisa](https://github.com/theusrodriguesz/OuvidoriaUnifacisa)** — sistema de ouvidoria institucional com interface e banco de dados.
-- **IGES e SIGO** — projetos do meu portfólio de desenvolvimento de software.
+<div align="center">
+  <a href="https://github.com/ItalocOliveira/Uniclass-v2.0"><img src="./assets/uniclass.svg" width="304" alt="Uniclass — mapa interativo do campus. Ver repositório."></a>
+  <a href="https://github.com/theusrodriguesz/OuvidoriaUnifacisa"><img src="./assets/ouvidoria.svg" width="304" alt="Ouvidoria Unifacisa — sistema de ouvidoria institucional. Ver repositório."></a>
+  <img src="./assets/iges-sigo.svg" width="304" alt="IGES e SIGO — projetos de software.">
+</div>
 
 ## Stack técnica
 

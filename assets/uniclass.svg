@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="304" height="106" viewBox="0 0 304 106" role="img" aria-labelledby="title desc">
+  <title id="title">Uniclass</title>
+  <desc id="desc">Mapa interativo do campus. Ver repositório.</desc>
+  <rect x="1" y="1" width="302" height="104" rx="16" fill="#112b27" stroke="#417363" stroke-width="2"/>
+  <rect x="12" y="13" width="51" height="46" rx="10" fill="#1d5146"/>
+  <path d="M18 23l13-5 12 5 13-5v24l-13 5-12-5-13 5zm13-5v24m12-19v24" fill="none" stroke="#83e2bc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="system-ui,sans-serif">
+    <text x="74" y="34" fill="#f2faf6" font-size="20" font-weight="700">Uniclass</text>
+    <text x="74" y="55" fill="#aed9cc" font-size="14">Mapa interativo do campus</text>
+    <text x="74" y="83" fill="#ffba83" font-size="14" font-weight="650">Ver repositório ↗</text>
+  </g>
+</svg>

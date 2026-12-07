@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="304" height="106" viewBox="0 0 304 106" role="img" aria-labelledby="title desc">
+  <title id="title">Ouvidoria Unifacisa</title>
+  <desc id="desc">Ouvidoria institucional. Ver repositório.</desc>
+  <rect x="1" y="1" width="302" height="104" rx="16" fill="#112b27" stroke="#417363" stroke-width="2"/>
+  <rect x="12" y="13" width="51" height="46" rx="10" fill="#1d5146"/>
+  <path d="M20 19h35v23H36l-9 7v-7h-7zm9 9h17m-17 6h12" fill="none" stroke="#83e2bc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="system-ui,sans-serif">
+    <text x="74" y="34" fill="#f2faf6" font-size="20" font-weight="700">Ouvidoria Unifacisa</text>
+    <text x="74" y="55" fill="#aed9cc" font-size="14">Ouvidoria institucional</text>
+    <text x="74" y="83" fill="#ffba83" font-size="14" font-weight="650">Ver repositório ↗</text>
+  </g>
+</svg>

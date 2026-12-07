@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-labelledby="hero-title hero-desc">
   <title id="hero-title">Matheus Florencio</title>
-  <desc id="hero-desc">Desenvolvedor full stack e fundador da Wirgo Tecnologia, em João Pessoa, Brasil.</desc>
+  <desc id="hero-desc">Wirgo Tecnologia. João Pessoa, Brasil.</desc>
   <defs>
   <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
     <path d="M28 0H0V28" fill="none" stroke="#22443e" stroke-width="1"/>
@@ -24,5 +24,5 @@
   <path d="M55 82h34" stroke="#ffba83" stroke-width="3"/>
   <text x="104" y="88" fill="#a4ddc8" font-family="monospace" font-size="20" letter-spacing="3">JOÃO PESSOA, BRASIL</text>
   <text x="52" y="167" fill="#f2faf6" font-family="system-ui,sans-serif" font-size="66" font-weight="750" letter-spacing="-3">Matheus Florencio</text>
-  <text x="56" y="219" fill="#aed9cc" font-family="system-ui,sans-serif" font-size="27">Full stack · Fundador da Wirgo Tecnologia</text>
+  <text x="56" y="219" fill="#aed9cc" font-family="system-ui,sans-serif" font-size="31">Wirgo Tecnologia</text>
 </svg>
