@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="244" viewBox="0 0 960 244" role="img" aria-labelledby="stack-title stack-desc">
+  <title id="stack-title">Stack técnica</title>
+  <desc id="stack-desc">Web e mobile: React, React Native, TypeScript, JavaScript, HTML e CSS. Backend: NestJS, Java, Python e PHP. Bancos: PostgreSQL, MySQL e Oracle. Ferramentas: Git, GitHub, Docker e WordPress.</desc>
+  <defs>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+    <path d="M28 0H0V28" fill="none" stroke="#22443e" stroke-width="1"/>
+  </pattern>
+  <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+    <stop stop-color="#091a1a"/><stop offset="1" stop-color="#132e29"/>
+  </linearGradient>
+</defs>
+  <rect x="1" y="1" width="958" height="242" rx="24" fill="url(#background)" stroke="#417363" stroke-width="2"/>
+
+  <path d="M480 24v196M24 122h912" stroke="#417363"/>
+  <g font-family="system-ui,sans-serif"><text x="34" y="48" fill="#ffba83" font-size="18" font-weight="700" letter-spacing="2">WEB E MOBILE</text><text x="34" y="80" fill="#f2faf6" font-size="24">React · React Native · TypeScript</text><text x="34" y="105" fill="#aed9cc" font-size="19">JavaScript · HTML · CSS</text></g>
+  <g font-family="system-ui,sans-serif"><text x="506" y="48" fill="#ffba83" font-size="18" font-weight="700" letter-spacing="2">BACKEND</text><text x="506" y="80" fill="#f2faf6" font-size="24">NestJS · Java · Python · PHP</text></g>
+  <g font-family="system-ui,sans-serif"><text x="34" y="159" fill="#ffba83" font-size="18" font-weight="700" letter-spacing="2">BANCOS DE DADOS</text><text x="34" y="191" fill="#f2faf6" font-size="24">PostgreSQL · MySQL · Oracle</text></g>
+  <g font-family="system-ui,sans-serif"><text x="506" y="159" fill="#ffba83" font-size="18" font-weight="700" letter-spacing="2">FERRAMENTAS</text><text x="506" y="191" fill="#f2faf6" font-size="24">Git · GitHub · Docker · WordPress</text></g>
+</svg>

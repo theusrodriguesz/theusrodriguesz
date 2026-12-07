@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="170" viewBox="0 0 960 170" role="img" aria-labelledby="icos-title icos-desc">
+  <title id="icos-title">ICOS Saúde</title>
+  <desc id="icos-desc">Plataforma em produção na rede pública municipal de saúde.</desc>
+  <defs>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+    <path d="M28 0H0V28" fill="none" stroke="#22443e" stroke-width="1"/>
+  </pattern>
+  <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+    <stop stop-color="#091a1a"/><stop offset="1" stop-color="#132e29"/>
+  </linearGradient>
+</defs>
+  <rect x="1" y="1" width="958" height="168" rx="24" fill="url(#background)" stroke="#417363" stroke-width="2"/>
+
+  <rect x="713" y="14" width="224" height="142" rx="12" fill="url(#grid)"/>
+  <path d="M719 88h47l16-26 23 54 20-37h15l13 9h73" fill="none" stroke="#83e2bc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="926" cy="88" r="5" fill="#ffba83"/>
+  <text x="36" y="42" fill="#ffba83" font-family="monospace" font-size="18" letter-spacing="2">EM PRODUÇÃO</text>
+  <text x="34" y="99" fill="#f2faf6" font-family="system-ui,sans-serif" font-size="54" font-weight="750">ICOS Saúde</text>
+  <text x="36" y="138" fill="#aed9cc" font-family="system-ui,sans-serif" font-size="24">Plataforma da rede pública municipal de saúde</text>
+</svg>

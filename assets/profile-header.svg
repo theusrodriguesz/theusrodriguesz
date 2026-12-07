@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Matheus Florencio</title>
+  <desc id="hero-desc">Desenvolvedor full stack e fundador da Wirgo Tecnologia, em João Pessoa, Brasil.</desc>
+  <defs>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+    <path d="M28 0H0V28" fill="none" stroke="#22443e" stroke-width="1"/>
+  </pattern>
+  <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+    <stop stop-color="#091a1a"/><stop offset="1" stop-color="#132e29"/>
+  </linearGradient>
+</defs>
+  <rect x="1" y="1" width="958" height="298" rx="24" fill="url(#background)" stroke="#417363" stroke-width="2"/>
+
+  <rect x="625" y="22" width="302" height="256" rx="14" fill="url(#grid)" opacity=".72"/>
+  <g fill="none" stroke-linejoin="round">
+    <path d="M675 68h62l27 27h113m-218 93h67l26 27h136m-199 33h106l35-35" stroke="#548677" stroke-width="2"/>
+    <path d="M768 61l111 64v72l-111 64-111-64v-72z" stroke="#548677"/>
+    <path d="M768 90l89 51-89 51-89-51z" fill="#1d5146" stroke="#83e2bc" stroke-width="2"/>
+    <path d="M679 141v40l89 51v-40z" fill="#123a32" stroke="#83e2bc" stroke-width="2"/>
+    <path d="M857 141v40l-89 51v-40z" fill="#0c2523" stroke="#83e2bc" stroke-width="2"/>
+    <path d="m722 140 46-26 46 26-46 26z" fill="#ffba83" stroke="#ffd6b6" stroke-width="2"/>
+  </g>
+  <g fill="#ffba83"><circle cx="675" cy="68" r="4"/><circle cx="877" cy="95" r="4"/><circle cx="888" cy="215" r="4"/><circle cx="689" cy="248" r="4"/></g>
+  <path d="M55 82h34" stroke="#ffba83" stroke-width="3"/>
+  <text x="104" y="88" fill="#a4ddc8" font-family="monospace" font-size="20" letter-spacing="3">JOÃO PESSOA, BRASIL</text>
+  <text x="52" y="167" fill="#f2faf6" font-family="system-ui,sans-serif" font-size="66" font-weight="750" letter-spacing="-3">Matheus Florencio</text>
+  <text x="56" y="219" fill="#aed9cc" font-family="system-ui,sans-serif" font-size="27">Full stack · Fundador da Wirgo Tecnologia</text>
+</svg>

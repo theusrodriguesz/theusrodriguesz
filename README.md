@@ -1,44 +1,30 @@
-<h1 align="center">Matheus Florencio</h1>
+<div align="center">
+  <img src="./assets/profile-header.svg" width="960" alt="Matheus Florencio — desenvolvedor full stack e fundador da Wirgo Tecnologia, em João Pessoa, Brasil.">
+  <p>
+    <a href="https://wirgotecnologia.com.br"><strong>Wirgo Tecnologia</strong></a>
+    &nbsp;·&nbsp;
+    <a href="https://www.linkedin.com/in/matheus-florencioo/"><strong>LinkedIn</strong></a>
+  </p>
+</div>
 
-<p align="center">
-  <strong>Desenvolvedor full stack · Fundador da Wirgo Tecnologia</strong><br>
-  João Pessoa, PB · Brasil
-</p>
+Desenvolvo software para **saúde pública, educação e empresas**, da interface ao banco de dados. Sou fundador da **Wirgo Tecnologia** e tenho interesse em aplicações orientadas a dados.
 
-<p align="center">
-  <a href="https://wirgotecnologia.com.br">Wirgo Tecnologia</a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/matheus-florencioo/">LinkedIn</a>
-</p>
+## Projetos
 
-## Sobre mim
+<a href="https://icosaude.com.br"><img src="./assets/icos-saude.svg" width="960" alt="Conheça o ICOS Saúde, plataforma em produção na rede pública municipal de saúde."></a>
 
-Desenvolvo aplicações web e mobile, da interface ao backend e ao banco de dados. Na Wirgo Tecnologia, trabalho com software sob medida para empresas, instituições e serviços de saúde, com interesse especial em soluções orientadas a dados.
+- **[Uniclass](https://github.com/ItalocOliveira/Uniclass-v2.0)** — mapa interativo para encontrar salas e outros espaços no campus.
+- **[Ouvidoria Unifacisa](https://github.com/theusrodriguesz/OuvidoriaUnifacisa)** — sistema de ouvidoria institucional com interface e banco de dados.
+- **IGES e SIGO** — projetos do meu portfólio de desenvolvimento de software.
 
-Estudei Desenvolvimento de Aplicações Multiplataforma por dois anos na Espanha, onde participei de projetos acadêmicos de software.
+## Stack técnica
 
-## Projetos em destaque
+<img src="./assets/tech-stack.svg" width="960" alt="Web e mobile: React, React Native, TypeScript, JavaScript, HTML e CSS. Backend: NestJS, Java, Python e PHP. Bancos de dados: PostgreSQL, MySQL e Oracle. Ferramentas: Git, GitHub, Docker e WordPress.">
 
-### [ICOS Saúde](https://icosaude.com.br)
+<details>
+<summary><strong>Formação e idiomas</strong></summary>
 
-Plataforma de saúde em produção na rede pública municipal.
+<p>Estudei Desenvolvimento de Aplicações Multiplataforma por dois anos na Espanha, onde participei de projetos acadêmicos de software.</p>
 
-| Projeto | Descrição |
-| --- | --- |
-| [Uniclass](https://github.com/ItalocOliveira/Uniclass-v2.0) | Mapa interativo que ajuda estudantes, funcionários e visitantes a se localizar no campus. |
-| [Ouvidoria Unifacisa](https://github.com/theusrodriguesz/OuvidoriaUnifacisa) | Sistema de ouvidoria institucional com interface e banco de dados. |
-
-Meu portfólio também inclui **IGES**, **SIGO** e sites sob medida para empresas.
-
-## Tecnologias
-
-| Área | Ferramentas |
-| --- | --- |
-| Web e mobile | HTML, CSS, JavaScript, TypeScript, React, React Native |
-| Backend | Java, Python, PHP, NestJS |
-| Bancos de dados | MySQL, PostgreSQL, Oracle Database |
-| Desenvolvimento | Git, GitHub, Docker, WordPress |
-
-## Idiomas
-
-**Português** nativo · **Espanhol** C2 · **Inglês** B2 · **Italiano** B2
+<p><strong>Português</strong> nativo · <strong>Espanhol</strong> C2 · <strong>Inglês</strong> B2 · <strong>Italiano</strong> B2</p>
+</details>
