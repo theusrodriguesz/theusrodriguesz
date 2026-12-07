@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/profile-header.svg" width="960" alt="Matheus Florencio — desenvolvedor full stack e fundador da Wirgo Tecnologia, em João Pessoa, Brasil.">
+  <img src="./assets/profile-header.svg" width="960" alt="Matheus Florencio — Wirgo Tecnologia">
   <p>
     <a href="https://wirgotecnologia.com.br"><strong>Wirgo Tecnologia</strong></a>
     &nbsp;·&nbsp;
